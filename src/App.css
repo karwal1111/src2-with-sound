@@ -1,0 +1,118 @@
+html, body {
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  height: 100%;
+  background: #0f0f0f;
+  font-family: Arial, sans-serif;
+}
+
+.app {
+  display: flex;
+  height: 100vh;
+}
+
+/* Sidebar */
+.sidebar {
+  width: 200px;
+  background: #181818;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  border-right: 1px solid #333;
+}
+
+.sidebar button {
+  padding: 8px;
+  border-radius: 6px;
+  border: none;
+  background: gold;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+/* Main */
+.main {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.main h1 {
+  color: white;
+  margin-bottom: 30px;
+}
+
+.lockContainer {
+  display: flex;
+  gap: 30px;
+}
+
+/* Dial */
+.dialWrapper {
+  width: 100px;
+  height: 100px;
+  position: relative;
+}
+
+.indicator {
+  position: absolute;
+  top: -8px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 4px;
+  height: 15px;
+  background: gold;
+  z-index: 10;
+  border-radius: 2px;
+}
+
+.dial {
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  background: radial-gradient(circle, #444, #111);
+  border: 3px solid #888;
+  position: relative;
+  cursor: pointer;
+  transition: transform 0.25s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.correctRing {
+  box-shadow: 0 0 15px lime;
+}
+
+.number {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform-origin: center;
+  font-size: 14px;
+  color: #aaa;
+  font-weight: bold;
+  width: 20px;
+  margin-left: -10px;
+  margin-top: -10px;
+}
+
+.activeNumber {
+  color: gold;
+  font-size: 16px;
+}
+
+/* Victory */
+.victory {
+  position: absolute;
+  bottom: 40px;
+  color: gold;
+  font-size: 24px;
+  animation: fadeIn 0.5s ease-in-out;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0 }
+  to { opacity: 1 }
+}
